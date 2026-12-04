@@ -66,7 +66,7 @@ The initial grid uses unit ground movement costs. Repeating the same query demon
 - **Course:** Algorithms and Data Structures
 - **Degree:** BSc in Computer Engineering
 - **Project type:** Individual
-- **Final grade:** 30/30 cum laude (highest possible grade)
+- **Final grade:** 30/30 cum laude
 
 ## Author and context
 
