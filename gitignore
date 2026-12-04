@@ -1,0 +1,9 @@
+# Build products
+/movhex
+*.o
+*.out
+
+# Local editor and system files
+.DS_Store
+.vscode/
+.idea/
