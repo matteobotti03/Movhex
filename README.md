@@ -63,7 +63,7 @@ The initial grid uses unit ground movement costs. Repeating the same query demon
 ## Academic Context
 
 - **University:** Politecnico di Milano
-- **Course:** Algorithms and Data Structures
+- **Course:** Algorithms and Principles of Computer Science
 - **Degree:** BSc in Computer Engineering
 - **Project type:** Individual
 - **Final grade:** 30/30 cum laude
