@@ -1,0 +1,12 @@
+# Build outputs
+/movhex
+/movhex.exe
+*.o
+*.obj
+*.out
+*.dSYM/
+
+# Local development files
+.DS_Store
+.vscode/
+.idea/
